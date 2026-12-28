@@ -1,55 +1,5 @@
 [
   {
-    "id": "78a9e466-466e-4bf1-ba74-3177522241af",
-    "createdAt": "2026-12-28T08:31:34.645Z",
-    "status": "applied",
-    "gradId": 25,
-    "gradName": "Reem Al Shehhi",
-    "actions": [
-      "remove_all_tags"
-    ],
-    "appliedAt": "2026-12-28T21:44:41.830Z",
-    "appliedActions": [
-      "remove_all_tags"
-    ],
-    "pendingActions": [],
-    "spriteStale": false,
-    "previous": {
-      "removedTags": [
-        {
-          "f": "graduation",
-          "i": 103,
-          "s": 0.817
-        },
-        {
-          "f": "graduation",
-          "i": 102,
-          "s": 0.714
-        },
-        {
-          "f": "graduation",
-          "i": 391,
-          "s": 0.404
-        },
-        {
-          "f": "jackets",
-          "i": 91,
-          "s": 0.453
-        },
-        {
-          "f": "jackets",
-          "i": 62,
-          "s": 0.434
-        },
-        {
-          "f": "jackets",
-          "i": 31,
-          "s": 0.416
-        }
-      ]
-    }
-  },
-  {
     "id": "cedd3f8e-32ba-46f0-bb25-db29f86eb928",
     "createdAt": "2026-12-28T11:23:37.774Z",
     "status": "applied",
