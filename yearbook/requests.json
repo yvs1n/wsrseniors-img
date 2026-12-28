@@ -2,33 +2,196 @@
   {
     "id": "78a9e466-466e-4bf1-ba74-3177522241af",
     "createdAt": "2026-12-28T08:31:34.645Z",
-    "status": "pending",
+    "status": "applied",
     "gradId": 25,
     "gradName": "Reem Al Shehhi",
     "actions": [
       "remove_all_tags"
-    ]
+    ],
+    "appliedAt": "2026-12-28T21:44:41.830Z",
+    "appliedActions": [
+      "remove_all_tags"
+    ],
+    "pendingActions": [],
+    "spriteStale": false,
+    "previous": {
+      "removedTags": [
+        {
+          "f": "graduation",
+          "i": 103,
+          "s": 0.817
+        },
+        {
+          "f": "graduation",
+          "i": 102,
+          "s": 0.714
+        },
+        {
+          "f": "graduation",
+          "i": 391,
+          "s": 0.404
+        },
+        {
+          "f": "jackets",
+          "i": 91,
+          "s": 0.453
+        },
+        {
+          "f": "jackets",
+          "i": 62,
+          "s": 0.434
+        },
+        {
+          "f": "jackets",
+          "i": 31,
+          "s": 0.416
+        }
+      ]
+    }
   },
   {
     "id": "f64a331c-b6f3-4aa3-b7d4-a5893c86d518",
     "createdAt": "2026-12-28T11:15:20.608Z",
-    "status": "pending",
+    "status": "applied",
     "gradId": 13,
     "gradName": "Menna Mohamed",
     "actions": [
       "remove_all_tags"
-    ]
+    ],
+    "appliedAt": "2026-12-28T21:44:41.830Z",
+    "appliedActions": [
+      "remove_all_tags"
+    ],
+    "pendingActions": [],
+    "spriteStale": false,
+    "previous": {
+      "removedTags": [
+        {
+          "f": "graduation",
+          "i": 81,
+          "s": 0.861
+        },
+        {
+          "f": "graduation",
+          "i": 80,
+          "s": 0.82
+        },
+        {
+          "f": "graduation",
+          "i": 48,
+          "s": 0.69
+        },
+        {
+          "f": "graduation",
+          "i": 47,
+          "s": 0.69
+        },
+        {
+          "f": "graduation",
+          "i": 199,
+          "s": 0.594
+        },
+        {
+          "f": "graduation",
+          "i": 255,
+          "s": 0.427
+        }
+      ]
+    }
   },
   {
     "id": "cedd3f8e-32ba-46f0-bb25-db29f86eb928",
     "createdAt": "2026-12-28T11:23:37.774Z",
-    "status": "pending",
+    "status": "applied",
     "gradId": 36,
     "gradName": "Ali Hassan",
     "actions": [
       "remove_portrait",
       "remove_all_tags"
     ],
-    "note": "i look bad"
+    "note": "i look bad",
+    "appliedAt": "2026-12-28T21:44:41.830Z",
+    "appliedActions": [
+      "remove_portrait",
+      "remove_all_tags"
+    ],
+    "pendingActions": [],
+    "spriteStale": true,
+    "previous": {
+      "portrait": "yearbook/grads/36.webp",
+      "portraitHd": "yearbook/grads_hd/36.jpg",
+      "removedTags": [
+        {
+          "f": "graduation",
+          "i": 123,
+          "s": 0.892
+        },
+        {
+          "f": "graduation",
+          "i": 122,
+          "s": 0.857
+        },
+        {
+          "f": "graduation",
+          "i": 205,
+          "s": 0.689
+        },
+        {
+          "f": "graduation",
+          "i": 55,
+          "s": 0.683
+        },
+        {
+          "f": "graduation",
+          "i": 377,
+          "s": 0.68
+        },
+        {
+          "f": "graduation",
+          "i": 203,
+          "s": 0.678
+        },
+        {
+          "f": "graduation",
+          "i": 504,
+          "s": 0.657
+        },
+        {
+          "f": "graduation",
+          "i": 503,
+          "s": 0.641
+        },
+        {
+          "f": "graduation",
+          "i": 210,
+          "s": 0.522
+        },
+        {
+          "f": "graduation",
+          "i": 209,
+          "s": 0.496
+        },
+        {
+          "f": "prom_1",
+          "i": 45,
+          "s": 0.457
+        },
+        {
+          "f": "jackets",
+          "i": 22,
+          "s": 0.61
+        },
+        {
+          "f": "jackets",
+          "i": 21,
+          "s": 0.546
+        },
+        {
+          "f": "jackets",
+          "i": 3,
+          "s": 0.47
+        }
+      ]
+    }
   }
 ]
